@@ -1,1 +1,1 @@
-policies = ["base", "run-tp8sl8"]
+policies = ["base", "run-tp8to2"]
