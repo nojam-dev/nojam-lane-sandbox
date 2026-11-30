@@ -1,1 +1,1 @@
-policies = ["base", "run-tpc20z"]
+policies = ["base", "run-tpc2po"]
