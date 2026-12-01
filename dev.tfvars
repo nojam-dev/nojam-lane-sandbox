@@ -1,1 +1,1 @@
-policies = ["base", "run-tpdnrm"]
+policies = ["base", "run-tpdspl"]
