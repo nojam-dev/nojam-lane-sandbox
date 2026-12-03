@@ -1,1 +1,1 @@
-policies = ["base", "run-tpgokk"]
+policies = ["base", "run-tpgpmd"]
