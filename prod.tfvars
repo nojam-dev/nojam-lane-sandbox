@@ -1,1 +1,1 @@
-policies = ["base", "run-tpgpmd"]
+policies = ["base", "run-tpgrdi"]
