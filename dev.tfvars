@@ -1,1 +1,1 @@
-policies = ["base", "run-tpmqho"]
+policies = ["base", "run-tpmv3a"]
