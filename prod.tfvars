@@ -1,1 +1,1 @@
-policies = ["base", "run-tqal0r"]
+policies = ["base", "run-tqamgr"]
