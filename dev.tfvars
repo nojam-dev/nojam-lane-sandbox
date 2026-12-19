@@ -1,1 +1,1 @@
-policies = ["base", "run-tqaume"]
+policies = ["base", "run-tqazai"]
