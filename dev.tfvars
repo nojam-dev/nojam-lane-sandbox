@@ -1,1 +1,1 @@
-policies = ["base", "run-tqpmgr"]
+policies = ["base", "run-tqr251"]
