@@ -1,1 +1,1 @@
-policies = ["base", "run-tr0ycr"]
+policies = ["base", "run-tr10ae"]
